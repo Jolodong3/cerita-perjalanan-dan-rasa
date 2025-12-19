@@ -1,0 +1,134 @@
+body {
+    font-family: 'Georgia', sans-serif;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+header {
+    display: flex;
+    align-items: center; 
+    background-color: #005f73;
+    padding: 45px;
+    color: white;
+    justify-content: center;
+}
+.judul-section {
+    background: linear-gradient(135deg, #1e3a8a, #2563eb); 
+    text-align: center;
+    padding: 30px;
+    border-radius: 12px;
+    margin: 30px auto;
+    width: 85%;
+    color: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    animation: fadeIn 1s ease-in-out;
+}
+
+.judul-section h2 {
+    font-size: 32px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.3);
+}
+.judul-section {
+    animation: fadeIn 2s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+#bg {
+    background: url('bgmak.jpg') no-repeat center center/cover; 
+    color: white; 
+    text-align: center; 
+    padding: 270px; 
+    font-size: 20px;
+    font-style: italic;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5); 
+    margin: 0 auto; 
+    max-width: 100%; 
+}
+
+
+nav {
+    display: flex;
+    position: absolute;      
+    right: 0%;            
+    top: 13.7%;      
+    padding: 0;  
+}
+
+nav ul {
+    position: relative;
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    top: 0;
+    position: relative;
+    display: inline;
+    margin: 0 40px;
+}
+
+nav ul li a {
+    position: relative;
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-weight: bold;
+}
+#judulmenu{
+    text-align: center;
+    margin-top: 100px;
+    background-color: #005f73;
+    color: white;
+    padding: 30px;
+}
+
+#makanan {
+    display: flex;
+    padding: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.makanan-item {
+    background: white;
+    padding: 20px;
+    border-radius: 15px; 
+    box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.2); 
+    text-align: center;
+    width: 270px; 
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s;
+}
+
+.makanan-item:hover {
+    transform: scale(1.05);
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+
+.makanan-item img {
+    width: 100%; 
+    height: auto; 
+    border-radius: 15px;
+    box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.2); 
+    transition: transform 0.3s ease-in-out;
+}
+
+.makanan-item img:hover {
+    transform: scale(1.1);
+}
+
+
+footer {
+    background-color: #005f73;
+    color: #ffffff;
+    padding: 10px;
+    margin-top: 20px;
+}
